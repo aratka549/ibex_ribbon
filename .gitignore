@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Internal documentation (not for repo)
+CLAUDE.md
+CLEANUP_SUMMARY.md
+docs/ANALYSIS_REVIEW.md
+
+# Data files (large)
+Data/
+
+# Output files
+outputs/
+*.png
+*.pdf
+*.gif
+*.jpeg
+*.jpg
+
+# Exception: Allow example images for portfolio
+!examples/**/*.png
+!examples/**/*.pdf
+
+# Presentations and documents
+*.pptx
+~$*.pptx
+*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Legacy
+legacy_scripts/
